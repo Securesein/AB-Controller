@@ -1,0 +1,31 @@
+# Binaries
+ab-controller
+ab-controller.exe
+dist/
+
+# Test artifacts
+*.test
+*.out
+coverage.txt
+
+# Go workspace
+/vendor/
+
+# Secrets and local config — never commit these
+*.key
+*.pem
+*.p12
+config.local.yaml
+config.local.yml
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
