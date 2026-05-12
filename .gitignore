@@ -1,6 +1,6 @@
 # Binaries
-ab-controller
-ab-controller.exe
+/ab-controller
+/ab-controller.exe
 dist/
 
 # Test artifacts
