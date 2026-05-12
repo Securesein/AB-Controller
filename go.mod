@@ -1,3 +1,3 @@
 module github.com/Securesein/AB-Controller
 
-go 1.24
+go 1.26
